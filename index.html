@@ -3,56 +3,96 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Khaja Waseem Uddin — frontend developer and AI enthusiast." />
-  <meta name="theme-color" content="#10251b" />
-  <title>Khaja Waseem Uddin — Portfolio</title>
+  <meta name="description" content="Khaja Waseem Uddin — frontend developer and AI enthusiast. Open my portfolio desktop to explore projects, skills, and contact details." />
+  <meta name="theme-color" content="#101a18" />
+  <title>Waseem OS — Khaja Waseem Uddin</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script defer src="script.js"></script>
 </head>
 <body>
-  <header class="header" id="top">
-    <nav class="nav shell" aria-label="Primary navigation">
-      <a class="brand" href="#home" aria-label="Home"><span>KW</span><strong>Waseem</strong></a>
-      <button class="menu" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><i></i><i></i></button>
-      <div class="nav-links" id="nav-links">
-        <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a>
-      </div>
-      <a class="nav-cta" href="mailto:waseemu4466@gmail.com">Hire me <span>↗</span></a>
-    </nav>
-  </header>
+  <main class="desktop" id="desktop">
+    <div class="wallpaper" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="os-brand" href="#desktop" aria-label="Waseem OS home"><span class="brand-symbol">W</span><strong>Waseem OS</strong></a>
+      <div class="topbar-center"><span class="online-dot"></span> PORTFOLIO WORKSPACE</div>
+      <div class="system-status"><span>EN</span><span class="wifi-icon" aria-label="Online">◉</span><time id="clock">--:--</time></div>
+    </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-photo" role="img" aria-label="Portrait of Khaja Waseem Uddin"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content shell">
-        <p class="kicker"><span></span> Frontend developer · AI enthusiast</p>
-        <h1>I build digital ideas that <em>work.</em></h1>
-        <p class="intro">I'm <strong>Khaja Waseem Uddin</strong>, creating responsive interfaces and practical machine-learning projects that are clear, useful, and memorable.</p>
-        <div class="actions"><a class="button primary" href="#work">View my projects <span>↓</span></a><a class="button ghost" href="mailto:waseemu4466@gmail.com">Let's talk <span>↗</span></a></div>
-        <div class="social"><a href="https://github.com/khajawaseemuddin" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/khaja-waseem-uddin-a50b22362/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
-      </div>
+    <section class="desktop-icons" aria-label="Desktop applications">
+      <button class="desktop-icon" type="button" data-open="profile"><span class="app-icon icon-profile">KW</span><span>About Waseem</span></button>
+      <button class="desktop-icon" type="button" data-open="projects"><span class="app-icon icon-projects"><i></i><i></i><i></i><i></i></span><span>Projects</span></button>
+      <button class="desktop-icon" type="button" data-open="terminal"><span class="app-icon icon-terminal">&gt;_</span><span>Terminal</span></button>
+      <a class="desktop-icon" href="https://github.com/khajawaseemuddin" target="_blank" rel="noopener"><span class="app-icon icon-github">GH</span><span>GitHub</span></a>
+      <button class="desktop-icon" type="button" data-open="contact"><span class="app-icon icon-mail">@</span><span>Contact</span></button>
     </section>
 
-    <section class="skills"><div class="shell skills-inner"><p>Core skills</p><div><span>HTML & CSS</span><span>JavaScript</span><span>Python</span><span>Data Analysis</span><span>Git & GitHub</span></div></section>
-
-    <section class="about section" id="about"><div class="shell"><div class="label"><span>01</span> About</div><div class="about-grid"><h2>Turning complex problems into <em>simple experiences.</em></h2><div class="about-copy"><p>I enjoy working across the full journey of an idea—from understanding a problem and structuring data to shaping a polished interface.</p><p>My portfolio combines frontend development, computer vision, data exploration, and classification projects, with a focus on clean code and thoughtful details.</p><a href="#contact">Start a conversation <span>→</span></a></div></div></div></section>
-
-    <section class="work section" id="work"><div class="shell"><div class="work-head"><div><div class="label"><span>02</span> Selected work</div><h2>Featured <em>projects.</em></h2></div><div class="filters" aria-label="Filter projects"><button class="active" type="button" data-filter="all">All</button><button type="button" data-filter="ai">AI</button><button type="button" data-filter="data">Data</button><button type="button" data-filter="web">Web</button></div></div>
-      <div class="project-grid">
-        <article class="project featured" data-category="ai"><div class="project-image vehicle"><img src="assets/images/autochallan.jpeg" alt="Vehicle detection project" /><b>01</b></div><div class="project-body"><div class="tags"><span>Computer vision</span><span>YOLOv8</span><span>Python</span></div><h3>Vehicle Detection & Digital Challan System</h3><p>Real-time traffic monitoring for vehicle detection, speed estimation, license-plate recognition, challan generation, and violation records.</p><a href="https://github.com/khajawaseemuddin/VehiclePrototype" target="_blank" rel="noopener">Explore repository <span>↗</span></a></div></article>
-        <article class="project" data-category="data"><div class="project-image blue"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div><b>02</b></div><div class="project-body"><div class="tags"><span>EDA</span><span>Classification</span></div><h3>Student Performance</h3><p>Pass/fail analysis across 395 UCI records. Hold-out accuracy: 59.6%; F1: 69.2%.</p><a href="https://github.com/khajawaseemuddin/portfolio/tree/main/data-projects/student-performance-analysis" target="_blank" rel="noopener">View project <span>↗</span></a></div></article>
-        <article class="project" data-category="data"><div class="project-image green"><div class="graph"><i></i><i></i><i></i><i></i></div><b>03</b></div><div class="project-body"><div class="tags"><span>Time series</span><span>Regression</span></div><h3>Bike Sharing Demand</h3><p>Chronological demand forecasting across 17,379 hourly records. R²: 0.902.</p><a href="https://github.com/khajawaseemuddin/portfolio/tree/main/data-projects/bike-sharing-demand" target="_blank" rel="noopener">View project <span>↗</span></a></div></article>
-        <article class="project" data-category="data"><div class="project-image coral"><div class="grid-art"><i></i><i></i><i></i><i></i><i></i><i></i></div><b>04</b></div><div class="project-body"><div class="tags"><span>Machine learning</span><span>Imbalanced data</span></div><h3>Bank Marketing</h3><p>Leakage-aware classification across 45,211 records. ROC-AUC: 77.3%; recall: 63.9%.</p><a href="https://github.com/khajawaseemuddin/portfolio/tree/main/data-projects/bank-marketing-classification" target="_blank" rel="noopener">View project <span>↗</span></a></div></article>
-        <article class="project" data-category="web"><div class="project-image dark"><div class="browser"><i></i><i></i><i></i></div><b>05</b></div><div class="project-body"><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><h3>Personal Portfolio</h3><p>A responsive portfolio with project filtering, strong typography, dark mode, and accessible interactions.</p><div class="project-links"><a href="https://github.com/khajawaseemuddin/portfolio" target="_blank" rel="noopener">Source ↗</a><a href="https://khajawaseemuddin.github.io/portfolio" target="_blank" rel="noopener">Live demo ↗</a></div></div></article>
+    <section class="window" id="window-profile" data-window="profile" role="dialog" aria-label="About Waseem">
+      <header class="window-titlebar" data-drag-handle>
+        <span class="title-app icon-profile">KW</span><strong>About Waseem</strong><span class="title-spacer"></span>
+        <div class="window-controls"><button type="button" data-action="minimize" aria-label="Minimize window">−</button><button type="button" data-action="maximize" aria-label="Maximize window">□</button><button type="button" data-action="close" aria-label="Close window">×</button></div>
+      </header>
+      <div class="window-body about-window">
+        <div class="profile-banner">
+          <img src="assets/images/waseem.jpg" alt="Khaja Waseem Uddin" />
+          <div><p class="window-eyebrow">PORTFOLIO / PROFILE</p><h1>Khaja Waseem<br /><em>Uddin</em></h1><p class="profile-role">Frontend Developer <span>·</span> AI Enthusiast</p></div>
+        </div>
+        <div class="profile-content">
+          <div class="profile-summary"><span class="availability"><i></i> Open to opportunities</span><p>I build responsive interfaces and explore practical AI and data projects. I enjoy taking an idea from the first sketch to a clear, working experience.</p><div class="profile-actions"><button class="mini-button primary-mini" type="button" data-open="projects">Browse my work <span>↗</span></button><button class="mini-button" type="button" data-open="contact">Get in touch</button></div></div>
+          <div class="skill-groups"><div><h2>Frontend</h2><p>HTML · CSS · JavaScript · Responsive UI</p></div><div><h2>Data & AI</h2><p>Python · Data Analysis · Classification · Computer Vision</p></div><div><h2>Workflow</h2><p>Git · GitHub · Reproducible project workflows</p></div></div>
+        </div>
       </div>
-    </div></section>
+      <footer class="window-status"><span>Profile.txt</span><span>Ready</span></footer>
+    </section>
 
-    <section class="contact section" id="contact"><p>03 / Contact</p><h2>Have an idea?<br /><em>Let's build it.</em></h2><a class="mail" href="mailto:waseemu4466@gmail.com">waseemu4466@gmail.com <span>↗</span></a><div class="contact-social"><a href="https://github.com/khajawaseemuddin" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/khaja-waseem-uddin-a50b22362/" target="_blank" rel="noopener">LinkedIn ↗</a></div></section>
+    <section class="window projects-window" id="window-projects" data-window="projects" role="dialog" aria-label="Projects" hidden>
+      <header class="window-titlebar" data-drag-handle>
+        <span class="title-app icon-projects"><i></i><i></i><i></i><i></i></span><strong>Projects</strong><span class="title-spacer"></span>
+        <div class="window-controls"><button type="button" data-action="minimize" aria-label="Minimize window">−</button><button type="button" data-action="maximize" aria-label="Maximize window">□</button><button type="button" data-action="close" aria-label="Close window">×</button></div>
+      </header>
+      <div class="project-app-layout">
+        <aside class="project-sidebar"><p>LIBRARY</p><button class="category-button active" type="button" data-category="all"><span>▦</span> All projects <b>05</b></button><button class="category-button" type="button" data-category="ai"><span>◈</span> AI & Vision <b>01</b></button><button class="category-button" type="button" data-category="data"><span>▤</span> Data science <b>03</b></button><button class="category-button" type="button" data-category="web"><span>◇</span> Web <b>01</b></button><div class="sidebar-note"><span>GitHub</span><a href="https://github.com/khajawaseemuddin" target="_blank" rel="noopener">View profile ↗</a></div></aside>
+        <div class="project-content"><div class="projects-toolbar"><div><p class="window-eyebrow">WORK / SELECTED PROJECTS</p><h2>Project library</h2></div><span class="project-count">05 projects</span></div>
+          <div class="project-list">
+            <article class="project-item" data-project-category="ai"><div class="project-thumb vehicle-thumb"><img src="assets/images/autochallan.jpeg" alt="Vehicle prototype preview" /></div><div class="project-description"><span class="project-type">COMPUTER VISION · PYTHON</span><h3>Vehicle Detection & Digital Challan</h3><p>Vehicle detection, speed estimation, license-plate recognition, challan generation, and violation records.</p><div class="project-item-footer"><span>OpenCV · YOLO · Flask</span><a href="https://github.com/khajawaseemuddin/VehiclePrototype" target="_blank" rel="noopener">Repository ↗</a></div></div></article>
+            <article class="project-item" data-project-category="data"><div class="project-thumb"><img src="assets/images/student-performance.png" alt="Final student grade distribution chart" /></div><div class="project-description"><span class="project-type">DATA SCIENCE · CLASSIFICATION</span><h3>Student Performance Analysis</h3><p>Pass/fail analysis on 395 UCI records, excluding earlier grades to reduce target leakage.</p><div class="project-item-footer"><span>Accuracy 59.6% · F1 69.2%</span><a href="https://github.com/khajawaseemuddin/portfolio/tree/main/data-projects/student-performance-analysis" target="_blank" rel="noopener">Source ↗</a></div></div></article>
+            <article class="project-item" data-project-category="data"><div class="project-thumb"><img src="assets/images/bike-demand.png" alt="Average bike rentals by hour chart" /></div><div class="project-description"><span class="project-type">DATA SCIENCE · REGRESSION</span><h3>Bike Sharing Demand</h3><p>Chronological demand analysis and forecasting across 17,379 hourly records.</p><div class="project-item-footer"><span>MAE 44.70 · R² 0.902</span><a href="https://github.com/khajawaseemuddin/portfolio/tree/main/data-projects/bike-sharing-demand" target="_blank" rel="noopener">Source ↗</a></div></div></article>
+            <article class="project-item" data-project-category="data"><div class="project-thumb"><img src="assets/images/bank-marketing.png" alt="Bank marketing class balance chart" /></div><div class="project-description"><span class="project-type">DATA SCIENCE · CLASSIFICATION</span><h3>Bank Marketing</h3><p>Imbalanced term-deposit classification with duration excluded from pre-call features.</p><div class="project-item-footer"><span>ROC-AUC 77.3% · Recall 63.9%</span><a href="https://github.com/khajawaseemuddin/portfolio/tree/main/data-projects/bank-marketing-classification" target="_blank" rel="noopener">Source ↗</a></div></div></article>
+            <article class="project-item" data-project-category="web"><div class="project-thumb web-thumb"><span>KW</span></div><div class="project-description"><span class="project-type">WEB · HTML / CSS / JS</span><h3>Personal Portfolio</h3><p>A responsive desktop-style portfolio with an interactive project library.</p><div class="project-item-footer"><span>Static · Vercel</span><a href="https://github.com/khajawaseemuddin/waseem-portfolio" target="_blank" rel="noopener">Source ↗</a></div></div></article>
+          </div>
+        </div>
+      </div>
+      <footer class="window-status"><span id="project-status">All projects · 05 items</span><span>GitHub repository</span></footer>
+    </section>
+
+    <section class="window terminal-window" id="window-terminal" data-window="terminal" role="dialog" aria-label="Terminal" hidden>
+      <header class="window-titlebar" data-drag-handle><span class="title-app icon-terminal">&gt;_</span><strong>Terminal</strong><span class="title-spacer"></span><div class="window-controls"><button type="button" data-action="minimize" aria-label="Minimize window">−</button><button type="button" data-action="maximize" aria-label="Maximize window">□</button><button type="button" data-action="close" aria-label="Close window">×</button></div></header>
+      <div class="terminal-body"><p>Waseem OS [Version 1.0.0]</p><p>Portfolio workspace ready. Type <code>help</code> to see available commands.</p><div class="terminal-output" id="terminal-output"></div><form id="terminal-form"><label for="terminal-input">C:\Waseem&gt;</label><input id="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal command" /></form></div>
+      <footer class="window-status"><span>PowerShell</span><span>UTF-8</span></footer>
+    </section>
+
+    <section class="window contact-window" id="window-contact" data-window="contact" role="dialog" aria-label="Contact" hidden>
+      <header class="window-titlebar" data-drag-handle><span class="title-app icon-mail">@</span><strong>Contact</strong><span class="title-spacer"></span><div class="window-controls"><button type="button" data-action="minimize" aria-label="Minimize window">−</button><button type="button" data-action="maximize" aria-label="Maximize window">□</button><button type="button" data-action="close" aria-label="Close window">×</button></div></header>
+      <div class="contact-body"><div class="contact-mark">KW</div><p class="window-eyebrow">LET'S CONNECT</p><h2>Have a project<br />or opportunity?</h2><p>Send me a note. I'm open to junior developer roles, collaborations, and interesting projects.</p><a class="email-link" href="mailto:waseemu4466@gmail.com">waseemu4466@gmail.com <span>↗</span></a><div class="contact-links"><a href="https://github.com/khajawaseemuddin" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/khaja-waseem-uddin-a50b22362/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+      <footer class="window-status"><span>Mail</span><span>Online</span></footer>
+    </section>
+
+    <section class="start-menu" id="start-menu" aria-label="Start menu" hidden>
+      <div class="start-search"><span>⌕</span><input id="app-search" type="search" placeholder="Search apps and projects" aria-label="Search apps and projects" /></div>
+      <div class="start-heading"><strong>Pinned</strong><span>All apps <b>›</b></span></div>
+      <div class="pinned-apps"><button type="button" data-open="profile"><span class="app-icon icon-profile">KW</span>About</button><button type="button" data-open="projects"><span class="app-icon icon-projects"><i></i><i></i><i></i><i></i></span>Projects</button><button type="button" data-open="terminal"><span class="app-icon icon-terminal">&gt;_</span>Terminal</button><button type="button" data-open="contact"><span class="app-icon icon-mail">@</span>Contact</button></div>
+      <div class="start-recommend"><p>RECOMMENDED</p><button type="button" data-open="projects"><span class="recent-icon">↗</span><span><strong>Latest work</strong><small>Explore five selected projects</small></span></button><button type="button" data-open="profile"><span class="recent-icon">KW</span><span><strong>Profile</strong><small>Skills and background</small></span></button></div>
+      <div class="start-footer"><span><i></i> Khaja Waseem Uddin</span><a href="mailto:waseemu4466@gmail.com" aria-label="Email Khaja Waseem Uddin">⏻</a></div>
+    </section>
+
+    <footer class="taskbar">
+      <div class="taskbar-left"><button class="taskbar-app start-button" id="start-button" type="button" aria-label="Open Start menu" aria-expanded="false"><span class="windows-mark"><i></i><i></i><i></i><i></i></span></button><button class="search-shortcut" type="button" data-start-search><span>⌕</span> Search</button></div>
+      <div class="taskbar-apps"><button class="taskbar-app" type="button" data-open="profile" aria-label="About Waseem"><span class="app-icon icon-profile">KW</span></button><button class="taskbar-app" type="button" data-open="projects" aria-label="Projects"><span class="app-icon icon-projects"><i></i><i></i><i></i><i></i></span></button><button class="taskbar-app" type="button" data-open="terminal" aria-label="Terminal"><span class="app-icon icon-terminal">&gt;_</span></button></div>
+      <button class="taskbar-clock" id="clock-button" type="button" aria-label="Current date and time"><time id="taskbar-time">--:--</time><span id="taskbar-date">--/--/----</span></button>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </main>
-  <footer><div class="shell"><p>© <span id="year">2026</span> Khaja Waseem Uddin</p><a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>
