@@ -2,6 +2,10 @@
 
 A responsive personal portfolio for frontend development and AI/data projects.
 
+## Live portfolio
+
+[Open Waseem OS](https://waseem-portfolio-ebon.vercel.app/)
+
 ## Run locally
 
 ```bash
