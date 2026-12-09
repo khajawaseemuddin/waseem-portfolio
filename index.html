@@ -25,6 +25,7 @@
       <button class="desktop-icon" type="button" data-open="profile"><span class="app-icon icon-profile">KW</span><span>About Waseem</span></button>
       <button class="desktop-icon" type="button" data-open="projects"><span class="app-icon icon-projects"><i></i><i></i><i></i><i></i></span><span>Projects</span></button>
       <button class="desktop-icon" type="button" data-open="terminal"><span class="app-icon icon-terminal">&gt;_</span><span>Terminal</span></button>
+      <button class="desktop-icon" type="button" data-open="certifications"><span class="app-icon icon-certifications">✓</span><span>Certifications</span></button>
       <a class="desktop-icon" href="https://github.com/khajawaseemuddin" target="_blank" rel="noopener"><span class="app-icon icon-github">GH</span><span>GitHub</span></a>
       <button class="desktop-icon" type="button" data-open="contact"><span class="app-icon icon-mail">@</span><span>Contact</span></button>
     </section>
@@ -67,6 +68,32 @@
       <footer class="window-status"><span id="project-status">All projects · 05 items</span><span>GitHub repository</span></footer>
     </section>
 
+    <section class="window certifications-window" id="window-certifications" data-window="certifications" role="dialog" aria-label="Certifications" hidden>
+      <header class="window-titlebar" data-drag-handle>
+        <span class="title-app icon-certifications">✓</span><strong>Certifications</strong><span class="title-spacer"></span>
+        <div class="window-controls"><button type="button" data-action="minimize" aria-label="Minimize window">−</button><button type="button" data-action="maximize" aria-label="Maximize window">□</button><button type="button" data-action="close" aria-label="Close window">×</button></div>
+      </header>
+      <div class="certifications-content">
+        <div class="certifications-toolbar"><div><p class="window-eyebrow">LEARNING / VERIFIED CREDENTIALS</p><h2>Certifications</h2></div><span>10 credentials</span></div>
+        <div class="credential-grid">
+          <article class="credential-card credential-featured">
+            <div class="credential-badge"><img src="assets/images/aws-generative-ai-essentials.png" alt="AWS Partner: Generative AI Essentials badge" /></div>
+            <div><p class="credential-provider">Amazon Web Services · Training badge</p><h3>AWS Partner: Generative AI Essentials</h3><p>Foundational knowledge of AWS Generative AI Essentials Business Skill.</p><a href="https://www.credly.com/badges/777d0836-0567-40ba-aa31-8dcc3fd1da03/linked_in?t=tbf7pj" target="_blank" rel="noopener">Verify on Credly ↗</a></div>
+          </article>
+          <article class="credential-card"><p class="credential-provider">Amazon Web Services · Issued Mar 2026</p><h3>AWS SimuLearn: Create an AI Smart Assistant</h3><a href="https://www.linkedin.com/in/khaja-waseem-uddin/details/certifications/" target="_blank" rel="noopener">View on LinkedIn ↗</a></article>
+          <article class="credential-card"><p class="credential-provider">Amazon Web Services · Issued Mar 2026</p><h3>AWS SimuLearn: Secure Conversational AI with Guardrails</h3><a href="https://www.linkedin.com/in/khaja-waseem-uddin/details/certifications/" target="_blank" rel="noopener">View on LinkedIn ↗</a></article>
+          <article class="credential-card"><p class="credential-provider">Amazon Web Services · Issued Feb 2026</p><h3>Amazon Q Developer: Getting Started</h3><a href="https://www.linkedin.com/in/khaja-waseem-uddin/details/certifications/" target="_blank" rel="noopener">View on LinkedIn ↗</a></article>
+          <article class="credential-card"><p class="credential-provider">Amazon Web Services · Issued Feb 2026</p><h3>AWS SimuLearn: Explore the Amazon Bedrock Playgrounds</h3><a href="https://www.linkedin.com/in/khaja-waseem-uddin/details/certifications/" target="_blank" rel="noopener">View on LinkedIn ↗</a></article>
+          <article class="credential-card"><p class="credential-provider">Amazon Web Services · Issued Feb 2026</p><h3>Essentials of Prompt Engineering</h3><a href="https://www.linkedin.com/in/khaja-waseem-uddin/details/certifications/" target="_blank" rel="noopener">View on LinkedIn ↗</a></article>
+          <article class="credential-card"><p class="credential-provider">Amazon Web Services · Issued Jan 2026</p><h3>Introduction to Generative AI – Art of the Possible</h3><a href="https://www.linkedin.com/in/khaja-waseem-uddin/details/certifications/" target="_blank" rel="noopener">View on LinkedIn ↗</a></article>
+          <article class="credential-card"><p class="credential-provider">Udemy · Issued Jun 2024</p><h3>CSS And Javascript Crash Course</h3><a href="https://www.udemy.com/certificate/UC-d5c14305-71da-4262-9878-631b0f823fa9/" target="_blank" rel="noopener">Verify credential ↗</a></article>
+          <article class="credential-card"><p class="credential-provider">Udemy · Issued May 2024</p><h3>Learn Coding with Java from Scratch: Essential Training</h3><a href="https://www.udemy.com/certificate/UC-b291862a-36ff-445e-b1dc-5c43269f63e4/" target="_blank" rel="noopener">Verify credential ↗</a></article>
+          <article class="credential-card"><p class="credential-provider">Udemy · Issued May 2024</p><h3>Data Structures and OOP with C++</h3><a href="https://www.udemy.com/certificate/UC-c37d8d60-e43e-4144-b653-27fa7c063114/" target="_blank" rel="noopener">Verify credential ↗</a></article>
+        </div>
+      </div>
+      <footer class="window-status"><span>Credentials.txt</span><span>10 verified credentials</span></footer>
+    </section>
+
     <section class="window terminal-window" id="window-terminal" data-window="terminal" role="dialog" aria-label="Terminal" hidden>
       <header class="window-titlebar" data-drag-handle><span class="title-app icon-terminal">&gt;_</span><strong>Terminal</strong><span class="title-spacer"></span><div class="window-controls"><button type="button" data-action="minimize" aria-label="Minimize window">−</button><button type="button" data-action="maximize" aria-label="Maximize window">□</button><button type="button" data-action="close" aria-label="Close window">×</button></div></header>
       <div class="terminal-body"><p>Waseem OS [Version 1.0.0]</p><p>Portfolio workspace ready. Type <code>help</code> to see available commands.</p><div class="terminal-output" id="terminal-output"></div><form id="terminal-form"><label for="terminal-input">C:\Waseem&gt;</label><input id="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal command" /></form></div>
@@ -82,7 +109,7 @@
     <section class="start-menu" id="start-menu" aria-label="Start menu" hidden>
       <div class="start-search"><span>⌕</span><input id="app-search" type="search" placeholder="Search apps and projects" aria-label="Search apps and projects" /></div>
       <div class="start-heading"><strong>Pinned</strong><span>All apps <b>›</b></span></div>
-      <div class="pinned-apps"><button type="button" data-open="profile"><span class="app-icon icon-profile">KW</span>About</button><button type="button" data-open="projects"><span class="app-icon icon-projects"><i></i><i></i><i></i><i></i></span>Projects</button><button type="button" data-open="terminal"><span class="app-icon icon-terminal">&gt;_</span>Terminal</button><button type="button" data-open="contact"><span class="app-icon icon-mail">@</span>Contact</button></div>
+      <div class="pinned-apps"><button type="button" data-open="profile"><span class="app-icon icon-profile">KW</span>About</button><button type="button" data-open="projects"><span class="app-icon icon-projects"><i></i><i></i><i></i><i></i></span>Projects</button><button type="button" data-open="certifications"><span class="app-icon icon-certifications">✓</span>Certifications</button><button type="button" data-open="terminal"><span class="app-icon icon-terminal">&gt;_</span>Terminal</button><button type="button" data-open="contact"><span class="app-icon icon-mail">@</span>Contact</button></div>
       <div class="start-recommend"><p>RECOMMENDED</p><button type="button" data-open="projects"><span class="recent-icon">↗</span><span><strong>Latest work</strong><small>Explore five selected projects</small></span></button><button type="button" data-open="profile"><span class="recent-icon">KW</span><span><strong>Profile</strong><small>Skills and background</small></span></button></div>
       <div class="start-footer"><span><i></i> Khaja Waseem Uddin</span><a href="mailto:waseemu4466@gmail.com" aria-label="Email Khaja Waseem Uddin">⏻</a></div>
     </section>

@@ -13,6 +13,7 @@ A desktop-inspired responsive portfolio for **Khaja Waseem Uddin**, frontend dev
 - Draggable, minimize, maximize, and close window controls
 - Desktop and taskbar application shortcuts
 - Project-library filters
+- Certifications app with verified AWS and Udemy credentials
 - Working terminal command interface
 - About, project, terminal, GitHub, and contact apps
 - Responsive phone, tablet, and desktop layouts
@@ -39,6 +40,7 @@ waseem-portfolio/
     `-- images/
         |-- waseem.jpg
         |-- autochallan.jpeg
+        |-- aws-generative-ai-essentials.png
         |-- student-performance.png
         |-- bike-demand.png
         |-- bike-feature-importance.png
